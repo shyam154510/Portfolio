@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple portfolio</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+<body>
+    <div id="show-outer" onclick="changeBack()">
+    <div id="show" onclick="changeBack()">
+        <img id="show-image">
+    </div>
+    </div>
+    <header class="header">
+        <a href="#" class="logo"><span>Shyam Kumar</span></a>
+        <nav class="navbar">
+            <a href="#" class="active">portfolio</a>
+            <a href="#certificates">certificates</a>
+            <a href="assets/shyam_resume.pdf" download >resume</a>
+            <a href="#projects">projects</a>
+            <a href="#education">education</a>
+        </nav>
+        <a href="#contact-form" class="contact">contact me</a>
+    </header>
+
+    <section class="home">
+        <div class="home-content">
+            <h3> Hi</h3>
+
+            <h1>I'm <span>Shyam Kumar</span></h1>
+            <h1>a Frontend Developer</h1>
+
+            <p>My passion lies in turning ideas into intutive interfaces-blending creativity with usability to create websites that not only look great but also work seamlessly,with hands-on experience in front-end development,and interactive design,i bring a thoughtfull and technical approach to every project.</p>
+
+            <div class="btn-box">
+                <button class="btn-1">Hire me</button>
+                <button class="btn-2">experience</button>
+            </div>
+
+        </div>
+        <div class="img-box">
+            <img src="assets/image.jpeg" alt="">
+        </div>
+    </section>
+
+    <section class="certificates" id="certificates">
+        <div class="certificates-contents">
+        <h1>Certificates</h1>
+        <ul id="certificate">
+        </ul>
+        </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+        <div id="portfolio-content">
+        <h1>My Projects</h1>
+        <ul id="project">
+        </ul>
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <div class="education-content">
+            <h1>Education</h1>
+            <ul class="list">
+                <li>Pragati Engineering College, Surampalem 
+                    <br><span>B.Tech in ECE</span></li>
+                <li>VSM College Of Engineering, Ramchandrapuram 
+                    <br><span>State Board Of Technical Education and Training</span></li>
+                <li>ZPP High School, Vadapalli 
+                    <br><span>Andhra Pradesh Board of Secondary Education</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        
+        <div class="about-img">
+            <img src="assets/image.jpeg" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me<span></h2>
+                <h3>Frontend<span>Developer</span></h3>
+                <p>My passion lies in turning ideas into intutive interfaces-blending creativity with usability to create websites that not only look great but also work seamlessly,with hands-on experience in front-end development,and interactive design,i bring a thoughtfull and technical approach to every project.</p>
+                <a href="#" class="btn-2">experience</a>
+        </div>
+    </section>
+    
+    <section class="contact-form" id="contact-form">
+        <h2 class="contact-me">Contact<span>Me</span></h2>
+
+        <form action="#">
+
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email"
+                placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <input type="number"
+                 placeholder="Phone Number">
+                <input type="text"
+                placeholder="Subject">
+            </div>
+
+            <textarea name="" id="" cols="30"
+            rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message"
+            class="btn-1">
+        </form>
+    </section>
+
+    <footer class="footer">
+
+        <div class="social">
+            <a href="https://www.instagram.com/mr_shyam._.1?igsh=MWJ3aHV2azJlankxYQ==&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/16tb7kVLuN/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/shyam-kumar-90549333b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/shyam154510"><i class="fa-brands fa-github"></i></a>
+        </div>
+
+        <ul class="list">
+            <li>
+                <a href="#">FAQ</a>
+            </li>
+            <li>
+                <a href="#">services</a>
+            </li>
+            <li>
+                <a href="#about">About Me</a>
+            </li>
+            <li>
+                <a href="#">Contact</a>
+            </li>
+            <li>
+                <a href="#">Privacy Policy</a>
+            </li>
+        </ul>
+
+        <p class="copyright">Shyam | All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
